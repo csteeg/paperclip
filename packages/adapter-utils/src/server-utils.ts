@@ -15,7 +15,7 @@ import { redactCommandText } from "./command-redaction.js";
 import { windowsCommandTarget } from "./process-command.js";
 import { prepareWindowsTerminalJob } from "./windows-terminal-job.js";
 import { boundExecutionContinuationForPrompt, continuationPromptOmissionNote } from "./execution-continuation-bounds.js";
-export { continuationMessageRevisions } from "./execution-continuation-bounds.js";
+export { boundInteractionResponsesForRunnerTurn, continuationMessageRevisions, runnerCommandBytes } from "./execution-continuation-bounds.js";
 
 export type RunnerTurnContinuationBound = {
   maxBytes: number;
